@@ -22,15 +22,40 @@ This project consists of a React-based frontend and a FastAPI-based backend desi
 
 ### Installation
 
-#### Frontend
-1. Navigate to the `frontend` directory.
-2. Run `npm install`.
-3. Start the development server with `npm start`.
-
 #### Backend
-1. Navigate to the `backend` directory.
-2. Install dependencies: `pip install -r requirements.txt`.
-3. Start the FastAPI server: `uvicorn main:app --reload`.
+1. Navigate to the `backend` directory:
+   ```bash
+   cd backend
+   ```
+2. Create a virtual environment:
+   ```bash
+   python -m venv venv
+   ```
+3. Activate the virtual environment:
+   - **Windows**: `venv\Scripts\activate`
+   - **Mac/Linux**: `source venv/bin/activate`
+4. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+5. Start the FastAPI server:
+   ```bash
+   uvicorn main:app --reload
+   ```
+
+#### Frontend
+1. Navigate to the `frontend` directory:
+   ```bash
+   cd frontend
+   ```
+2. Install packages:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm start
+   ```
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
